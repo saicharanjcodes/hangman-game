@@ -8,8 +8,8 @@ chosenword = random.choice(wordlist)
 while True:
         chances += 1
 
-        if chances < 4:
-            letter = input("enter you letter (3 chances): ")
+        if chances < 11:
+            letter = input("enter you letter (10 chances): ")
 
             for i in chosenword:
                 if letter == i:
